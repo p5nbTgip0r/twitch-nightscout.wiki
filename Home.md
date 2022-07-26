@@ -1,1 +1,3 @@
-Welcome to the twitch-nightscout wiki!
+Navigation:
+
+- [[Setup]]
