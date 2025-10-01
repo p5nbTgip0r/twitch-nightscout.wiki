@@ -1,3 +1,3 @@
 Navigation:
 
-- [[Setup]]
+*   \[\[Setup]]
